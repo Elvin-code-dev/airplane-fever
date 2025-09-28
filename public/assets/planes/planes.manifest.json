@@ -1,0 +1,24 @@
+{
+  "defaultSet": "grey",
+  "sets": {
+    "grey": [
+      "plane_jet_grey_s_01.png","plane_jet_grey_s_02.png","plane_jet_grey_s_03.png",
+      "plane_jet_grey_s_04.png","plane_jet_grey_s_05.png","plane_jet_grey_s_06.png",
+      "plane_jet_grey_s_07.png","plane_jet_grey_s_08.png","plane_jet_grey_s_09.png",
+      "plane_jet_grey_s_10.png","plane_jet_grey_s_11.png","plane_jet_grey_s_12.png"
+    ],
+    "red": [
+      "plane_jet_red_s_1.png","plane_jet_red_s_1_alt.png",
+      "plane_jet_red_s_2.png","plane_jet_red_s_2_alt.png",
+      "plane_jet_red_s_3.png","plane_jet_red_s_3_alt.png"
+    ],
+    "blue": [
+      "plane_jet_blue_s_01.png","plane_jet_blue_s_02.png","plane_jet_blue_s_03.png"
+    ],
+    "green": [
+      "plane_jet_green_s_01.png","plane_jet_green_s_02.png","plane_jet_green_s_03.png"
+    ]
+  },
+  "scale": { "s": 0.9 },
+  "angleOffsetDeg": 0
+}

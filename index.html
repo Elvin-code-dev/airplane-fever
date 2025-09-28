@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Airplane Fever</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="group">
+        <label for="mapSelect">Map:</label>
+        <select id="mapSelect">
+          <option value="default">Default Field</option>
+          <option value="city">City Dusk</option>
+          <option value="islands">Islands</option>
+        </select>
+      </div>
+      <div class="group">
+        <label for="shootToggle">Shoot Mode</label>
+        <input type="checkbox" id="shootToggle" />
+      </div>
+      <div class="group hint">Tip: click a plane and drag a path. Land on runways.</div>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <div class="hud" id="hud"></div>
+
+    <div class="btns">
+      <button class="pause" id="pauseBtn">Pause</button>
+      <button class="restart" id="restartBtn">Restart</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
